@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TaskNest - Your student productivity dashboard">
+    <title>TaskNest | Student Productivity</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Main Layout -->
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+
+            <div class="sidebar-logo">
+                <h2>TaskNest</h2>
+            </div>
+
+            <nav class="sidebar-nav" aria-label="Main navigation">
+                <ul>
+                    <li>
+                        <a href="#dashboard" class="nav-link active">
+                            Dashboard
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#assignments" class="nav-link">
+                            Assignments
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#timetable" class="nav-link">
+                            Timetable
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#progress" class="nav-link">
+                            Progress
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+        </aside>
+
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Header -->
+            <header class="top-header">
+
+                <div class="welcome-section">
+                    <h1>Welcome Back!</h1>
+                    <p>Let's make today productive.</p>
+                </div>
+
+                <div class="header-actions">
+                    <button
+                        id="themeToggle"
+                        type="button"
+                        aria-label="Toggle dark and light theme"
+                    >
+                        Dark / Light
+                    </button>
+                </div>
+
+            </header>
+
+
+            <!-- Dashboard Section -->
+            <section id="dashboard" class="dashboard-section">
+
+                <div class="section-heading">
+                    <h2>Dashboard</h2>
+                    <p>Here's your productivity overview.</p>
+                </div>
+
+
+                <!-- Statistics Cards -->
+                <div class="stats-container">
+
+                    <article class="stat-card">
+                        <h3>Total Assignments</h3>
+                        <p id="totalAssignments">0</p>
+                    </article>
+
+                    <article class="stat-card">
+                        <h3>Completed</h3>
+                        <p id="completedAssignments">0</p>
+                    </article>
+
+                    <article class="stat-card">
+                        <h3>Pending</h3>
+                        <p id="pendingAssignments">0</p>
+                    </article>
+
+                    <article class="stat-card" id="progress">
+                        <h3>Overall Progress</h3>
+                        <p id="overallProgress">0%</p>
+                        <progress
+                            id="progressBar"
+                            value="0"
+                            max="100"
+                        >
+                            0%
+                        </progress>
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- Assignments Section -->
+            <section id="assignments" class="assignments-section">
+
+                <div class="section-heading">
+                    <h2>Upcoming Assignments</h2>
+                    <p>Keep track of your upcoming tasks.</p>
+                </div>
+
+                <div class="assignment-actions">
+                    <button id="addAssignmentBtn" type="button">
+                        + Add New Assignment
+                    </button>
+                </div>
+
+                <!-- Assignment List -->
+                <div id="assignmentList" class="assignment-list">
+
+                    <p id="emptyAssignments">
+                        No assignments yet. Add your first assignment!
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            
+<!-- Timetable Section -->
+<section id="timetable" class="timetable-section">
+
+    <div class="section-heading">
+        <h2>Today's Study Timetable</h2>
+        <p>Stay focused and follow your study schedule.</p>
+    </div>
+
+    <div class="timetable-actions">
+        <button id="addTimetableBtn" type="button">
+            + Add Study Session
+        </button>
+    </div>
+
+    <!-- Timetable Form -->
+    <div id="timetableFormContainer"></div>
+
+    <!-- Timetable List -->
+    <div id="timetableList" class="timetable-list">
+
+        <article class="timetable-item">
+            <time datetime="07:00">07:00 AM</time>
+            <div>
+                <h3>Mathematics</h3>
+                <p>Practice and problem solving</p>
+            </div>
+        </article>
+
+        <article class="timetable-item">
+            <time datetime="09:00">09:00 AM</time>
+            <div>
+                <h3>Science</h3>
+                <p>Reading and revision</p>
+            </div>
+        </article>
+
+        <article class="timetable-item">
+            <time datetime="11:00">11:00 AM</time>
+            <div>
+                <h3>English</h3>
+                <p>Writing and grammar practice</p>
+            </div>
+        </article>
+
+        <article class="timetable-item">
+            <time datetime="16:00">04:00 PM</time>
+            <div>
+                <h3>Social Science</h3>
+                <p>Study and note-making</p>
+            </div>
+        </article>
+
+    </div>
+
+</section>
+
+
+
+            <!-- Footer -->
+            <footer class="footer">
+                <p>© 2026 TaskNest. Stay organized, stay productive.</p>
+            </footer>
+
+        </main>
+
+    </div>
+
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
